@@ -1,4 +1,3 @@
-# Next.js Coding Standards
 Here we will define the best practices for working in Next.js, as determined for this specific project. This is to ensure uniformity of code styling throughout the project.
 
 ## Link
