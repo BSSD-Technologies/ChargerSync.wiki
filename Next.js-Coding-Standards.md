@@ -14,3 +14,17 @@ Follow the provided example:
 ```
 
 Notice that the `Link` component passes its `href` to the child component. You no longer need to put an `href` for the child component.
+
+## Number Input
+Material UI does not recommend using `type="number"` for it's `TextField` input component. Instead, we use the `OutlinedInput` component with `inputComponent={"input"}`.
+
+Follow the provided example:
+
+```
+<OutlinedInput
+  inputComponent={"input"}
+  inputProps={{
+    type: "number"
+  }}
+/>
+```
